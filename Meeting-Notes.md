@@ -35,8 +35,7 @@ Action Items:
 	-When by due date: By the end of the class (02/10/2023)
 
 
-
-### **Issue Report Template:**
+**Issue Report Template:**
 
 Issue Description:
 
