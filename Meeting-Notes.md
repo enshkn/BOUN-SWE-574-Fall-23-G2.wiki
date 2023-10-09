@@ -1,4 +1,4 @@
-# **Meeting Notes**
+# **Meeting Notes 02/10/2023**
 
 Date: 02/10/2023
 Participants: Gökalp, Amine, Enes Hakan, Tevfik, Mücahit, Görkem, Deniz
