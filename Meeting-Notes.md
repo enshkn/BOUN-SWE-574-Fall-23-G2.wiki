@@ -27,17 +27,17 @@ Discussions:
 	**Documentation**
 	-All team members
 
--Channels for each group will be created on Discord.
--Since force pushing is risky, directs commits to main is blocked.
--It is discussed to proceed with two different instances for development and test.
--Previous requirements of the project will be used for initial ones. New requirements will be added to them.
--Before finalizing requirements, a file will be created to review draft requirements. Görkem will create a Google Doc for requirements to facilitate coordination. [Google Doc Link](https://docs.google.com/document/d/1K39HDnQ0RFge2hzijPmb5qSxi4IrrzDQIRmnmzNsz0o/edit?usp=sharing)
--Requirements will be added to wiki after finalization.
--Enes Hakan will add search in chronological order and feed activity as new requirements, other team members will review them. If there is no objections, these will added reqıirements permenantly.
--Hour feature will be added to story model.
--On the backend side, search feature will be reviewed. If it is not applicable to new requirements it will be changed.
--Deniz will share a link for Postman workspace. [Postman Workspace Link](https://app.getpostman.com/join-team?invite_code=abcecadaa291418ffe418fdb1345b8c5&target_code=39f34dbf80d388ed29e90539d0e319d9)
--Photograph adding in a story will be tested on frontend side.
+* Channels for each group will be created on Discord.
+* Since force pushing is risky, directs commits to main is blocked.
+* It is discussed to proceed with two different instances for development and test.
+* Previous requirements of the project will be used for initial ones. New requirements will be added to them.
+* Before finalizing requirements, a file will be created to review draft requirements. Görkem will create a Google Doc for requirements to facilitate coordination. [Google Doc Link](https://docs.google.com/document/d/1K39HDnQ0RFge2hzijPmb5qSxi4IrrzDQIRmnmzNsz0o/edit?usp=sharing)
+* Requirements will be added to wiki after finalization.
+* Enes Hakan will add search in chronological order and feed activity as new requirements, other team members will review them. If there is no objections, these will added reqıirements permenantly.
+* Hour feature will be added to story model.
+* On the backend side, search feature will be reviewed. If it is not applicable to new requirements it will be changed.
+* Deniz will share a link for Postman workspace. [Postman Workspace Link](https://app.getpostman.com/join-team?invite_code=abcecadaa291418ffe418fdb1345b8c5&target_code=39f34dbf80d388ed29e90539d0e319d9)
+* Photograph adding in a story will be tested on frontend side.
 
 
 
