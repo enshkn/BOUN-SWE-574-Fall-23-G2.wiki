@@ -11,3 +11,6 @@ While writing the requirements, care will be taken to ensure that each requireme
 * Traceable: A requirement should be traceable, meaning that it should be possible to track the requirement back to its source and to any related requirements or documentation.
 # Existing Requirements
 # New Requirements
+* Each user should be able to see in their activity feed when a user in their follow list likes a story and who liked it.
+
+* Each user, when one of the users in the follow list starts to follow another user, should be able to see who this new user is and who the follower is.
