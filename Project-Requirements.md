@@ -1,4 +1,5 @@
 # Glossary
+* Activity Feed: It is an area customised for each user according to the users they follow. This area is designed to send notifications and inform the user when any of the other users they follow like a story or start following a user.
 # Preparation of Requirements
 While writing the requirements, care will be taken to ensure that each requirement has the following 7 characteristics.
 
