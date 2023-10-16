@@ -19,3 +19,6 @@ While writing the requirements, care will be taken to ensure that each requireme
 * Users should be able to increase or decrease the story selection areas by adding distance information when searching based on location. 
 
 * Users should be able to add a date-time filter to the stories they filter by searching based on location and distance.
+
+* Each user should be able to see in their recommended feed the stories related to the followed users' stories labels, locations, dates. 
+
