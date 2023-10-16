@@ -1,6 +1,24 @@
+# **Meeting Notes 16/10/2023**
+
+Date: 16/10/2023
+Participants: Deniz, Gökalp, Enes Hakan, Amine, Görkem, Uğur, Tevfik
+
+Agenda: Current situations, Requirements finalization, used technology decision
+
+Discussion:
+
+-Web front-end will be continue from Hasan Deniz' project
+-There will be 3 different environment for backend web application (test-dev-prod)
+-There will be 3 different environment for frontend web application (dev-prod)
+-A meeting was held about the Recommendation system.
+-Planning was done on architecture.
+-CI/CD commits were tested.
+-Group members were evaluated about the requirements and new requirements were determined.
+
+
 # **Meeting Notes 13/10/2023**
 
-Date: 02/10/2023
+Date: 13/10/2023
 Participants: Deniz, Gökalp, Enes Hakan, Amine, Mücahit, Görkem, Uğur
 
 Agenda: Current situation, requirements and mock-ups
