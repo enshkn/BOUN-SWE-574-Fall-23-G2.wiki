@@ -99,8 +99,9 @@ R.2.1.01 | Each user should be able to see in their activity feed when a user in
 -- | -- | -- | --
 R.2.1.02 | Users should be able to see the stories that take place in near by location in chronological order. | Search | Location
 R.2.1.03 | Users should be able to increase or decrease the story selection areas by adding distance information when searching based on location. | Search | Location
-R.2.1.04 | Users should be able to add a date-time filter to the stories they filter by searching based on location and distance. | Search | Time
-R.2.1.05 | Each user should be able to see in their recommended feed the stories related to the followed users' stories labels, locations, dates. | Recommendation | -
+R.2.1.04 | Users should be able to add a date-time filter to the stories. | Time
+R.2.1.05 | Users should be able to search stories based on location and distance. | Search
+R.2.1.06 | Each user should be able to see in their recommended feed the stories related to the followed users' stories labels, locations, dates. | Recommendation | -
 
  
 
