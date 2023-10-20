@@ -10,7 +10,18 @@ While writing the requirements, care will be taken to ensure that each requireme
 * Feasible: A requirement should be feasible, meaning that it should be possible to implement the requirement within the constraints of the project.
 * Well-Defined: A requirement should be well-defined, meaning that it should be specific enough to provide a clear understanding of what is expected.
 * Traceable: A requirement should be traceable, meaning that it should be possible to track the requirement back to its source and to any related requirements or documentation.
+# Requirements Notation
+
+
+R. | X. | X. | X.
+-- | -- | -- | --
+Requirements | Release of Product | 1: Functional Req. | # of requirements.
+  | 0,1,2,3 etc | 2: Non Functional Req. |  
+  |   | 3: Domanin Requirements. |  
+
+
 # Existing Requirements
+
 # New Requirements
 * Each user should be able to see in their activity feed when a user in their follow list likes a story and who liked it.
 
