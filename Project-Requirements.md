@@ -13,13 +13,12 @@ While writing the requirements, care will be taken to ensure that each requireme
 # Requirements Notation
 
 
+
+
 R. | X. | X. | X.
 -- | -- | -- | --
 Requirements | Release of Product | 1: Functional Req. | # of requirements.
-  | 1,2,3 etc | 2: Non Functional Req. |  
-  |   |  |  
-
-
+  | 1,2,3 etc | 2: Non Functional Req. |
 # Existing Requirements
 
 # New Requirements
