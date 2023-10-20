@@ -1,3 +1,22 @@
+# **Meeting Notes 20/10/2023**
+
+Date: 20/10/2023
+Participants: Deniz, Amine, Enes Hakan, Görkem, Mücahit, Tevfik
+
+Agenda: Requirement Finalization, Mockup Design, Feature Implementations
+
+Discussion:
+
+-Activity feed api will be descending based on their creation dates. Deniz
+-API endpoint updates on react. Görkem
+-The front end team needs to enable the react project to send stories without entering dates. Mücahit
+-Date-time added to backend. Pending implementation for react and mobile. Frontend team
+-Addition will be made to the backend models for recommended feed. Enes Hakan, Deniz
+-Mockup needs to be made for react including new features that will be added (timeline and recommended) and ui improvements. Mücahit
+-Team members will work to set up  the projects in their own PC. All team
+-fixing the development and main branches Gökalp, Amine
+-adding story page for the mobile app. Amine
+
 # **Meeting Notes 16/10/2023**
 
 Date: 16/10/2023
