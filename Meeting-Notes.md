@@ -7,15 +7,15 @@ Agenda: Requirement Finalization, Mockup Design, Feature Implementations
 
 Discussion:
 
--Activity feed api will be descending based on their creation dates. Deniz
--API endpoint updates on react. Görkem
--The front end team needs to enable the react project to send stories without entering dates. Mücahit
--Date-time added to backend. Pending implementation for react and mobile. Frontend team
--Addition will be made to the backend models for recommended feed. Enes Hakan, Deniz
--Mockup needs to be made for react including new features that will be added (timeline and recommended) and ui improvements. Mücahit
--Team members will work to set up  the projects in their own PC. All team
--fixing the development and main branches Gökalp, Amine
--adding story page for the mobile app. Amine
+* Activity feed api will be descending based on their creation dates. Deniz
+* API endpoint updates on react. Görkem
+* The front end team needs to enable the react project to send stories without entering dates. Mücahit
+* Date-time added to backend. Pending implementation for react and mobile. Frontend team
+* Addition will be made to the backend models for recommended feed. Enes Hakan, Deniz
+* Mockup needs to be made for react including new features that will be added (timeline and recommended) and ui improvements. Mücahit
+* Team members will work to set up  the projects in their own PC. All team
+* Fixing the development and main branches Gökalp, Amine
+* Adding story page for the mobile app. Amine
 
 # **Meeting Notes 16/10/2023**
 
@@ -26,13 +26,13 @@ Agenda: Current situations, Requirements finalization, used technology decision
 
 Discussion:
 
--Web front-end will be continue from Hasan Deniz' project
--There will be 3 different environment for backend web application (test-dev-prod)
--There will be 3 different environment for frontend web application (dev-prod)
--A meeting was held about the Recommendation system.
--Planning was done on architecture.
--CI/CD commits were tested.
--Group members were evaluated about the requirements and new requirements were determined.
+* Web front-end will be continue from Hasan Deniz' project
+* There will be 3 different environment for backend web application (test-dev-prod)
+* There will be 3 different environment for frontend web application (dev-prod)
+* A meeting was held about the Recommendation system.
+* Planning was done on architecture.
+* CI/CD commits were tested.
+* Group members were evaluated about the requirements and new requirements were determined.
 
 
 # **Meeting Notes 13/10/2023**
