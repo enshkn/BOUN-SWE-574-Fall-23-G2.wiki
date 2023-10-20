@@ -30,7 +30,68 @@ R. | X. | X. | X.
 Requirements | Release of Product | 1: Functional Req. | # of requirements.
   | 1,2,3 etc | 2: Non Functional Req. |
 # Existing Requirements
+<google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
 
+R.1.2.01 | The Dutluk platform shall be published as a web app. | General | Web
+-- | -- | -- | --
+R.1.2.02 | The Dutluk platform shall be published as a mobile app. | General | Mobile
+R.1.2.03 | The Dutluk platform shall be avaliable both for ios and android. | General | Mobile
+R.1.2.04 | The platform shall be published in English | General | Language
+R.1.1.01 | The homepage shall have a sign-up feature where guestes can create an account to be a user of the platform. | General | Register
+R.1.1.02 | The homepage shall have a log-in feature where users can access the app. | General | Login
+R.1.1.03 | Users shall be able to sign up with their email and their password. | Login-Register-Logout | Register
+R.1.1.04 | The username shall be created after registration. | Login-Register-Logout | Username
+R.1.1.05 | Each username shall be unique. | Login-Register-Logout | Username
+R.1.1.06 | Each mail address shall be unique | Login-Register-Logout | Mail Address
+R.1.1.07 | Users shall edit their profile after registering the app while the app on publish. | Login-Register-Logout | Personel Info
+R.1.1.08 | When a user register,she/he will be redirected to the home page. | Login-Register-Logout | Routing
+R.1.1.09 | Users shall be able to login the app with their credentials. | Login-Register-Logout | Login
+R.1.1.10 | Users shall be able to log out to leave out from the session. | Login-Register-Logout | Logout
+R.1.1.11 | If a user enters the wrong email or password, "incorrect password" error shall be thrown | Login-Register-Logout | Login
+R.1.1.12 | A user shall not be able to enter the application a second time while in session in the system. | Login-Register-Logout | User
+R.1.1.13 | Stories shall be created only and only by the app users. | Create Story | User
+R.1.1.14 | Each user shall be able to create any number of stories. | Create Story | Quote
+R.1.1.15 | Only users with "be on session" can create a story. | Create Story | User
+R.1.1.16 | When creating a story to the app, the title of the story shall be requested from the user. | Create Story | Title
+R.1.1.17 | When creating a story to the app, the text content of the story shall be requested from the user. | Create Story | Text Content
+R.1.1.18 | When creating a story to the app, the image(s) of the story shall be requested from the user. | Create Story | Image
+R.1.1.19 | When creating a story to the app, the location(s) of the story shall be requested from the user. | Create Story | Location
+R.1.1.20 | When creating a story for the app, the time type of the story shall be determined by the user. | Create Story | Time Resolution
+R.1.1.21 | The time dimension shall be able to point to an exact time on the timeline. | Create Story | Time Resolution
+R.1.1.22 | The time dimension shall point to an interval on the timeline. | Create Story | Time Resolution
+R.1.1.23 | The time dimension shall be specified as a specific moment. | Create Story | Time Resolution
+R.1.1.24 | The time dimension shall be a specific day. | Create Story | Time Resolution
+R.1.1.25 | The time dimension shall be able to be specified as a specific season of a specific year. | Create Story | Time Resolution
+R.1.1.26 | The time dimension shall be able to be specified as a specific year. | Create Story | Time Resolution
+R.1.1.27 | The time dimension shall be able to be specified as a specific decade. | Create Story | Time Resolution
+R.1.1.28 | Users shall be able to give location information to the stories they will create. | Create Story | Location
+R.1.1.29 | Users shall be able to assign tags to the stories they create. | Create Story | Tags
+R.1.1.30 | In cases where there is more than one tag, the app shall be suitable for entering more than one tag. | Create Story | Tags
+R.1.1.31 | In cases where there is more than one location information, the app shall be suitable for entering more than one location information. | Create Story | Location
+R.1.1.32 | All story posts shall be owned by only and only one user. | Story Piece | User
+R.1.1.33 | All story posts shall have only and only one title. | Story Piece | Title
+R.1.1.34 | All story posts shall have a text content (any length). location, and date information | Story Piece | Text Content
+R.1.1.35 | All story posts shall have at least one location (multiple locations allowed). | Story Piece | Location
+R.1.1.36 | All story posts shall have and date or date-time information according to the user time type preferences. | Story Piece | Time Resolution
+R.1.1.37 | The user shall be able to unfollow the users they have followed | Story Piece | Unfollow
+R.1.1.38 | The user shall be able to follow other users | Story Piece | Follow
+R.1.1.39 | Users shall be able to like other users’ stories | Story Piece | Like
+R.1.1.40 | Users shall be able to comment on the stories created and published on the app. | Story Piece | Comment
+R.1.1.41 | Users and guests shall be able to search for a specific keyword on the app page. | Story Piece | Search
+R.1.1.42 | There shall be an “add story” feature on a user’s page. | Story Piece | Create
+R.1.1.43 | There shall be a delete feature where a user can delete his/her specific story. | Story Piece | Delete
+R.1.1.44 | There shall be an edit feature to edit a user’s specific story. | Story Piece | Edit
+R.1.1.45 | A user shall be able to delete a story that belongs to him/her and only him/her. | Story Piece | Delete
+R.1.1.46 | A user must be able to edit a story that belongs to him/her and only him/her. | Story Piece | Edit
+R.1.1.47 | Only users with "be on session" can comment on a story. | Story Piece | Comment
+R.1.1.48 | Only users with "be on session" can like a story. | Story Piece | Like
+R.1.1.49 | The user shall only be able to delete comments that he or she has created. | Story Piece | Comment
+R.1.1.50 | The users shall be able to upload their profile picture. | Profile | Picture
+R.1.1.51 | The users shall be able to add personel info on their profile. | Profile | Personel Info
+R.1.1.52 | The app shall have the ability to select a specific location and search for stories that take place in that location. | Search | Location
+R.1.1.53 | The app shall have the feature of selecting a location as the centre, then specifying an area by entering radius information and filtering the stories in this area. | Search | Location
+R.1.1.54 | There shall be a feature to search for stories that take place before or after a certain date. | Search | Date
+R.1.1.55 | There shall be a feature to search for stories that take place before or after a certain date-time. | Search | Date-Time
 # New Requirements
 * Each user should be able to see in their activity feed when a user in their follow list likes a story and who liked it.
 
