@@ -93,13 +93,14 @@ R.1.1.53 | The app shall have the feature of selecting a location as the centre,
 R.1.1.54 | There shall be a feature to search for stories that take place before or after a certain date. | Search | Date
 R.1.1.55 | There shall be a feature to search for stories that take place before or after a certain date-time. | Search | Date-Time
 # New Requirements
-* Each user should be able to see in their activity feed when a user in their follow list likes a story and who liked it.
+<google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
 
-* Users should be able to see the stories that take place in a location in chronological order on a single screen.
+R.2.1.01 | Each user should be able to see in their activity feed when a user in their follow list likes a story and who liked it.
+-- | --
+R.2.1.02 | Users should be able to see the stories that take place in a location in chronological order on a single screen.
+R.2.1.03 | Users should be able to increase or decrease the story selection areas by adding distance information when searching based on location.
+R.2.1.04 | Users should be able to add a date-time filter to the stories they filter by searching based on location and distance.
+R.2.1.05 | Each user should be able to see in their recommended feed the stories related to the followed users' stories labels, locations, dates.
 
-* Users should be able to increase or decrease the story selection areas by adding distance information when searching based on location. 
-
-* Users should be able to add a date-time filter to the stories they filter by searching based on location and distance.
-
-* Each user should be able to see in their recommended feed the stories related to the followed users' stories labels, locations, dates. 
+ 
 
