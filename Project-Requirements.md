@@ -16,8 +16,8 @@ While writing the requirements, care will be taken to ensure that each requireme
 R. | X. | X. | X.
 -- | -- | -- | --
 Requirements | Release of Product | 1: Functional Req. | # of requirements.
-  | 0,1,2,3 etc | 2: Non Functional Req. |  
-  |   | 3: Domanin Requirements. |  
+  | 1,2,3 etc | 2: Non Functional Req. |  
+  |   |  |  
 
 
 # Existing Requirements
