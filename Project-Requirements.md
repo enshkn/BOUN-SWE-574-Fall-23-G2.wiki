@@ -12,6 +12,8 @@ G.07 | Time Dimension: The name given in documentation to the time expression fo
 G.08 | Be On Session: The state of being online in the system until a user logs out after entering the application with credentials.
 
 
+
+
 # Preparation of Requirements
 While writing the requirements, care will be taken to ensure that each requirement has the following 7 characteristics.
 
