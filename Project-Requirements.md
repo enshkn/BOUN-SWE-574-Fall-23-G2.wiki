@@ -2,6 +2,7 @@
 <google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
 
 G.01 | Activity Feed: It is an area customised for each user according to the users they follow. This area is designed to send notifications and inform the user when any of the other users they follow like a story or start following a user.
+-- | --
 G.02 | A user is defined as a person who registers to the application and uploads necessary personal data to the system.
 G.03 | A guest is defined as a person who connects The Dutluk App and hasn't been registered yet.
 G.04 | Profile:the section containing a user's name and surname, username, email, password change field, biography and profile photo.
@@ -9,12 +10,6 @@ G.05 | App : The short name used in the documentation of the Dutluk application,
 G.06 | Story : a snapshot that can only be created by any app user and reflects that user's personal memory of an event. Stories have a written narrative section, a title section, a photo section, a time section and a location section or sections and have tags.
 G.07 | Time Dimension: The name given in documentation to the time expression form that the user uses when uploading a story to the app. The time dimension allows the user to indicate the time of an event as a point on a timeline, or it can be expressed as a specific time interval. In addition, the unit used in the dimension of time expressed as a point or interval can be a second, minute, hour, day, season, year or decade.
 G.08 | Be On Session: The state of being online in the system until a user logs out after entering the application with credentials.
-
-
-
-
-
-
 # Preparation of Requirements
 While writing the requirements, care will be taken to ensure that each requirement has the following 7 characteristics.
 
