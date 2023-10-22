@@ -40,14 +40,14 @@ R.1.2.04 | The platform shall be published in English | General | Language
 R.1.1.01 | The homepage shall have a sign-up feature where guestes can create an account to be a user of the platform. | General | Register
 R.1.1.02 | The homepage shall have a log-in feature where users can access the app. | General | Login
 R.1.1.03 | Users shall be able to sign up with their email and their password. | Login-Register-Logout | Register
-R.1.1.04 | The username shall be created after registration. | Login-Register-Logout | Username
+R.1.1.04 | The username shall be created during registration. | Login-Register-Logout | Username
 R.1.1.05 | Each username shall be unique. | Login-Register-Logout | Username
-R.1.1.06 | Each mail address shall be unique | Login-Register-Logout | Mail Address
-R.1.1.07 | Users shall edit their profile after registering the app while the app on publish. | Login-Register-Logout | Personel Info
-R.1.1.08 | When a user register,she/he will be redirected to the home page. | Login-Register-Logout | Routing
+R.1.1.06 | Each mail address shall be unique. | Login-Register-Logout | Mail Address
+R.1.1.07 | Users shall be able to edit their profile bio, and user photo after registering the app. | Login-Register-Logout | Personal Info
+R.1.1.08 | When users register, they will be redirected to the login page. | Login-Register-Logout | Routing
 R.1.1.09 | Users shall be able to login the app with their credentials. | Login-Register-Logout | Login
-R.1.1.10 | Users shall be able to log out to leave out from the session. | Login-Register-Logout | Logout
-R.1.1.11 | If a user enters the wrong email or password, "incorrect password" error shall be thrown | Login-Register-Logout | Login
+R.1.1.10 | Users shall be able to log out to leave the session. | Login-Register-Logout | Logout
+R.1.1.11 | If a user enters the wrong email, username or password, "incorrect identifier or password" error shall be thrown. | Login-Register-Logout | Login
 R.1.1.12 | A user shall not be able to enter the application a second time while in session in the system. | Login-Register-Logout | User
 R.1.1.13 | Stories shall be created only and only by the app users. | Create Story | User
 R.1.1.14 | Each user shall be able to create any number of stories. | Create Story | Quote
