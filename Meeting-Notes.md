@@ -1,7 +1,7 @@
 # **Meeting Notes 27/10/2023**
 
 Date: 27/10/2023
-Participants: Deniz, Amine, Görkem, Tevfik, Enver
+Participants: Deniz, Amine, Görkem, Tevfik, Uğur
 
 Agenda: First Milestone Preparation, Web App Enhancement
 
