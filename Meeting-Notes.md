@@ -1,3 +1,21 @@
+# **Meeting Notes 27/10/2023**
+
+Date: 27/10/2023
+Participants: Deniz, Amine, Görkem, Tevfik, Enver
+
+Agenda: First Milestone Preparation, Web App Enhancement
+
+Discussion:
+
+* Discussed requirements of the first milestone
+* Discussed how to present and include elements
+* Discussed web application enhancement and bug fixes will be completed by Görke and Tevfik
+* Frontend mobile story add feature in progress (Amine)
+* Frontend web app bugfix related to the datetime issue closed by Deniz
+* Scenerios and background of the real user will be completed by Görkem and Enver
+* For the First Deliverable preparation will be started by Amine
+ 
+
 # **Meeting Notes 20/10/2023**
 
 Date: 20/10/2023
