@@ -15,6 +15,22 @@ Discussion:
 * Scenerios and background of the real user will be completed by Görkem and Enver
 * For the First Deliverable preparation will be started by Amine
  
+# **Meeting Notes 23/10/2023**
+
+Date: 23/10/2023
+Participants: Deniz, Amine, Enes Hakan, Görkem, Mücahit, Tevfik, Uğur, Gökalp
+
+Agenda: First Milestone
+
+Discussion:
+
+* First milestone presentation discussions are made.
+* How to proceed during presentation is discussed.
+* User story will be written during class session.
+* Questions that we need answers will be determined before M1 presentation and will be asked during customer feedback session.
+* The working parts will be prensented on the platforms and mock-ups will be used for presenting planning parts.
+* During M1, 2 person will be presenter, 2 person will be responsible for reviewing clients's expressions and 2 person will be taking notes.
+* A powerpoint will be prepared for presentation. Preparations will be started by Amine and other group member will contribute to online document.
 
 # **Meeting Notes 20/10/2023**
 
