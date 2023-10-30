@@ -1,3 +1,16 @@
+# Meeting Notes 28/10/2023
+Date:  28/10/2023
+Participants: Deniz, Amine, Görkem, Mücahit, Gökalp, Uğur
+Agenda: First Milestone Preparation, Web App Enhancement
+
+Discussion:
+
+* Discussed requirements of the first milestone
+* Discussed milestone presentation and include elements 
+* Scenerios and background of the real user will be completed by Görkem and Enver
+* New stories will be created by Mücahit
+
+
 # **Meeting Notes 27/10/2023**
 
 Date: 27/10/2023
