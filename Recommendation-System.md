@@ -1,1 +1,3 @@
-This section contains literature reviews and implementations of our recommendation system.
+This section will include the researches, applications, system designs for the recommendation engine that will be designed and then used in our project.
+
+[GOOGLE DRIVE PAGE](https://drive.google.com/drive/folders/1uX3A2o9DqpywtMYAQoVtQTx8yYhnKqmp?usp=drive_link)
