@@ -1,3 +1,5 @@
+# Google Drive Link for Milestone Reports
+[GOOGLE DRIVE PAGE](https://drive.google.com/drive/folders/1913PfAfClIg3utQ43f_PdsSMosXZnN11?usp=drive_link)
 # Milestone 1
 ## Customer Feedbacks
 * When the user creates a story, the date-time format inevitably requires the user to cover different dimensions. Therefore, improvements should be made on the existing grasping mechanism. With the improvements to be made, issues such as month-season incompatibility will be prevented and the user experience will be optimized.
