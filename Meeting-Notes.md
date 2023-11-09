@@ -1,3 +1,14 @@
+# **Meeting Notes 3/11/2023**
+Date:  1/11/2023
+Participants: Deniz, Amine, Görkem, Mücahit, Gökalp, 
+
+Agenda: First Milestone Preparation, Web App Enhancement
+
+Discussion:
+
+* Open Issues discussed.
+* Each member will take an open issue 
+
 # **Meeting Notes 28/10/2023**
 Date:  28/10/2023
 Participants: Deniz, Amine, Görkem, Mücahit, Gökalp, Uğur
