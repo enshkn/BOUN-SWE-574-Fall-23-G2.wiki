@@ -1,5 +1,21 @@
+# **Meeting Notes 13/11/2023**
+Date:  13/11/2023
+Participants: Deniz, Amine, Gökalp, Mücahit,Enes Hakan, Tevfik, Enver
+
+Agenda: Web App Enhancement, Mobile App Progress, Backend Progress
+
+Discussion:
+
+* Gökalp will continue from front-web development
+* Mücahit will develop the recommended page for mobile app
+* Enes Hakan will continue on working recommended engine
+* Deniz will continue adding features that recuested by frontend members to the backend 
+* Amine will start to working on timeline feature and profile feature for mobile app
+* Enver will continue from open issues from front-web app development
+* Tevfik will continue from open issues from front-web app development
+
 # **Meeting Notes 3/11/2023**
-Date:  1/11/2023
+Date:  3/11/2023
 Participants: Deniz, Amine, Görkem, Mücahit, Gökalp, 
 
 Agenda: Web App Enhancement, Mobile App Progress
