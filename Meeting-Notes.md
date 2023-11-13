@@ -2,7 +2,7 @@
 Date:  1/11/2023
 Participants: Deniz, Amine, Görkem, Mücahit, Gökalp, 
 
-Agenda: First Milestone Preparation, Web App Enhancement
+Agenda: Web App Enhancement, Mobile App Progress
 
 Discussion:
 
