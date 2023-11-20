@@ -1,4 +1,27 @@
 # **Meeting Notes 13/11/2023**
+Date:  17/11/2023
+Participants: Deniz, Amine, Gökalp, Mücahit, Enes Hakan, Tevfik, Uğur, Görkem
+
+Agenda: Web App UI Progress, Mobile App Progress, Backend-Recommendation System Progress Reviews and new responsibility allocations.
+
+Discussion:
+
+* It was decided to focus on the development of the frontend-web side. 
+Developments in the mobile app section were conveyed to the group members.
+The current system for the recommendation system was tested by the backend team.
+
+* It was evaluated that the frontend team should take individual allocations for the developments to be made in the web UI and that each of them should work in a separate branch (here the branches can be named with the members name) so that possible conflicts can be avoided while developing in parallel.
+
+* Recommendation system is seen to work as it is, in the next stage, functions such as matrix addition/subtraction/multiplication will be designed according to the RS architecture and will be implemented in the next stage.
+
+Actions:
+
+* Developments on the Web App UI side will continue.
+* For the developments on the Web App UI side, the frontend team will open a special branch for themselves when necessary to prevent conflicts when working in parallel.
+* Function and their triggering mechanism for the Recommendation System will be designed according to architecture and requirements will be written and made ready for implementation.
+* Mobile App side will continue to develop and improve.
+
+# **Meeting Notes 13/11/2023**
 Date:  13/11/2023
 Participants: Deniz, Amine, Gökalp, Mücahit,Enes Hakan, Tevfik, Enver
 
