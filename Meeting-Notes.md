@@ -1,4 +1,23 @@
-# **Meeting Notes 13/11/2023**
+# **Meeting Notes 20/11/2023**
+Date:  20/11/2023
+Participants: Deniz, Amine, Gökalp, Mücahit, Enes Hakan, Görkem
+Agenda: 
+* The issues that have been open for a long time have been criticised by Suzan Hoca that they should be closed, reassigned or cancelled (accepting the consequences). It was especially recommended that we take a quick action on this issue and it was also emphasised that the issue will be followed up by Suzan Hoca.
+* Current developments and plans for the Milestone II
+
+Discussion:
+* Frontend Web team current developments were discussed.
+* Recommendation Engine current developments were discussed.
+* Current developments of Frontend Mobile Team were discussed.
+* API simplification to backend was discussed.
+
+Actions:
+* It was decided to take the issue criticised by Suzan Hoca seriously, especially considering the impact of delays in dependent developments on the whole project, it was decided to make a policy change in this regard, accordingly: In order to complete the long-open issues and the developments that depend on them quickly, a deadline will be set for each assignment opened, and then a reassign or cancel decision will be taken if it cannot be completed by this date.
+* On the Frontend Web side, the developments planned to be delivered to the second customer presentation have been determined and issues have been opened.
+* For the Recommendation Engine, a planning was made so that the functions required by the backend will be written first and then implemented.
+* Mobile team decided to continue routine developments.
+
+# **Meeting Notes 17/11/2023**
 Date:  17/11/2023
 Participants: Deniz, Amine, Gökalp, Mücahit, Enes Hakan, Tevfik, Uğur, Görkem
 
@@ -23,7 +42,7 @@ Actions:
 
 # **Meeting Notes 13/11/2023**
 Date:  13/11/2023
-Participants: Deniz, Amine, Gökalp, Mücahit,Enes Hakan, Tevfik, Enver
+Participants: Deniz, Amine, Gökalp, Mücahit, Enes Hakan, Tevfik, Enver
 
 Agenda: Web App Enhancement, Mobile App Progress, Backend Progress
 
