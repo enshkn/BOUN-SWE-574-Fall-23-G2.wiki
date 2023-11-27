@@ -56,7 +56,7 @@ Actions:
 
 # **Meeting Notes 13/11/2023**
 Date:  13/11/2023
-Participants: Deniz, Amine, Gökalp, Mücahit, Enes Hakan, Tevfik, Enver
+Participants: Deniz, Amine, Gökalp, Mücahit, Enes Hakan, Tevfik, Uğur
 
 Agenda: Web App Enhancement, Mobile App Progress, Backend Progress
 
@@ -67,7 +67,7 @@ Discussion:
 * Enes Hakan will continue on working recommended engine
 * Deniz will continue adding features that recuested by frontend members to the backend 
 * Amine will start to working on timeline feature and profile feature for mobile app
-* Enver will continue from open issues from front-web app development
+* Uğur will continue from open issues from front-web app development
 * Tevfik will continue from open issues from front-web app development
 
 # **Meeting Notes 3/11/2023**
@@ -91,7 +91,7 @@ Discussion:
 
 * Discussed requirements of the first milestone
 * Discussed milestone presentation and include elements 
-* Scenerios and background of the real user will be completed by Görkem and Enver
+* Scenerios and background of the real user will be completed by Görkem and Uğur
 * New stories will be created by Mücahit
 
 
@@ -109,7 +109,7 @@ Discussion:
 * Discussed web application enhancement and bug fixes will be completed by Görke and Tevfik
 * Frontend mobile story add feature in progress (Amine)
 * Frontend web app bugfix related to the datetime issue closed by Deniz
-* Scenerios and background of the real user will be completed by Görkem and Enver
+* Scenerios and background of the real user will be completed by Görkem and Uğur
 * For the First Deliverable preparation will be started by Amine
  
 # **Meeting Notes 23/10/2023**
