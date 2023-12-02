@@ -20,7 +20,9 @@
 ## Story of Faruk Hoca
 * Tags: Bogazici, From USA to Turkey
 * Date: 1970s (Decade)
+* Location: Bogazici University
 ## Story:
+![Image: Melvyn Ingleby](https://media-cdn.t24.com.tr/media/library/2021/08/1629289482188-ekran-resmi-2021-08-18-14.59)
 * For me, Bogazici University was not only an educational institution, but also a manifesto of freedom, equality and scientific freedom. After studying at Yale University, I decided to join Bogazici University in the late 70's. I wanted to bring the knowledge and sense of freedom I had gained in America to this land. When I stepped into Bogazici, I did not only want to be a teacher, but I was also endeavouring to create a free educational atmosphere.
 
 * I still remember the first day I entered the school, at that time, of course, the landscaping had not been done, the South Square was just a dirt area, the Bosphorus was not so busy, as if everything was more calm. The view was breathtaking as always...
