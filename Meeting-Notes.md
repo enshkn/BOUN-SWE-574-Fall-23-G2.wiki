@@ -1,6 +1,17 @@
+# **Meeting Notes 01/12/2023**
+Date:  24/11/2023
+Participants: Deniz, Amine, Mücahit, Gökalp, Tevfik, Enes Hakan, Görkem
+Agenda: 
+* Current developments
+* Preperation of Milestone II Presentation
+
+Actions: 
+* A slideshow will be prepared.
+* Test data will be deleted and new stories will be added by group members.
+
 # **Meeting Notes 24/11/2023**
 Date:  24/11/2023
-Participants: Deniz, Amine, Mücahit, Enes Hakan, Görkem
+Participants: Deniz, Amine, Mücahit, Tevfik, Enes Hakan, Görkem
 Agenda: 
 * Updates about web and mobile development
 * Current developments and plans for the Milestone II
