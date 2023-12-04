@@ -1,6 +1,7 @@
 # **Meeting Notes 01/12/2023**
 Date:  24/11/2023
 Participants: Deniz, Amine, Mücahit, Gökalp, Tevfik, Enes Hakan, Görkem
+
 Agenda: 
 * Current developments
 * Preperation of Milestone II Presentation
