@@ -1,3 +1,14 @@
+# **Meeting Notes 08/12/2023**
+Date:  08/12/2023
+Participants: Deniz, Amine, Mücahit, Gökalp,Enes Hakan, 
+
+Agenda: 
+* Date format at Frontend will be updated by Enes Hakan
+* Unit tests for backend and frontend will be planed and done.
+* Date format will be updated at Backend by Hasan Deniz.
+
+
+
 # **Meeting Notes 01/12/2023**
 Date:  24/11/2023
 Participants: Deniz, Amine, Mücahit, Gökalp, Tevfik, Enes Hakan, Görkem
