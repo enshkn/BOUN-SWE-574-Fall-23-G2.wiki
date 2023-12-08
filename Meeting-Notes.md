@@ -2,7 +2,11 @@
 Date:  08/12/2023
 Participants: Deniz, Amine, Mücahit, Gökalp,Enes Hakan, 
 
-Agenda: 
+Agenda:
+* Feedback of customer presentation 2
+
+
+Actions:  
 * Date format at Frontend will be updated by Enes Hakan
 * Unit tests for backend and frontend will be planed and done.
 * Date format will be updated at Backend by Hasan Deniz.
