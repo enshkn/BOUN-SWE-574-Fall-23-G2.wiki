@@ -94,14 +94,45 @@ R.1.1.54 | There shall be a feature to search for stories that take place before
 R.1.1.55 | There shall be a feature to search for stories that take place before or after a certain date-time. | Search | Date-Time
 # New Requirements
 <google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
-
-R.2.1.01 | Each user should be able to see in their activity feed when a user in their follow list post a story. | Activity Feed | -
+R.2.1.01 | Each user should be able to see in their activity feed when a user in their follow list likes a story and who liked it. | Activity Feed | -
 -- | -- | -- | --
-R.2.1.02 | Users should be able to see the stories that take place in near by location in chronological order. | Search | Location
+R.2.1.02 | Users should be able to see the stories that take place in a location in chronological order on a single screen. | Search | Location
 R.2.1.03 | Users should be able to increase or decrease the story selection areas by adding distance information when searching based on location. | Search | Location
-R.2.1.04 | Users should be able to add a date-time filter to the stories. | Time
-R.2.1.05 | Users should be able to search stories based on location and distance. | Search
-R.2.1.06 | Each user should be able to see in their recommended feed the stories related to the followed users' stories labels, locations, dates. | Recommendation | -
+R.2.1.04 | Users should be able to add a date-time filter to the stories they filter by searching based on location and distance. | Search | Time
+R.2.1.05 | Each user should be able to see in their recommended feed the stories related to the followed users' stories labels, locations, dates. | Recommendation | -
+R.2.1.06 | The recommendation engine (Karadut) model shall be designed to use the word2vec method. | Recommendation | Model
+R.2.1.07 | The recommendation engine (Karadut) shall be able to semantically evaluate the title, body and tags entered by the user while creating stories. | Recommendation | Semantic Word
+R.2.1.08 | The desired weights shall be given to the text and title parts, which are semantically evaluated in the recommendation engine (Karadut). | Recommendation | Weight
+R.2.1.09 | For each story created in Dutluk, the vector expression of that story shall be calculated with the help of the model. | Recommendation | -
+R.2.1.10 | When at least one of the title, text, tags values of a story is changed, the vector value of the story shall be recalculated. | Recommendation | Update
+R.2.1.11 | Vector values calculated with the help of the model for each story in Dutluk shall be recorded in the database. | Recommendation | Database
+R.2.1.12 | The vector expression of each story shall have the same id as the id of the story. | Recommendation | Id
+R.2.1.13 | When a user who has never liked a story before likes one of the stories in Dutluk, the equivalent of the vector expression of the story he/she likes shall be defined to that user as user-taste. | Recommendation | User-taste
+R.2.1.14 | When a user who has already liked a story in Dutluk likes another story, the user-taste of that user shall be updated according to the vector of the story. | Recommendation | User-taste
+R.2.1.15 | When a user who has previously liked a story in Dutluk unlikes a story, the user-taste of that user shall be updated according to the story's vector. | Recommendation | User-taste
+R.2.1.16 | In user-taste update processes, the number of stories that the user has liked so far should be taken into account and this value shall be expressed as user-weight. | Recommendation | Like
+R.2.1.17 | In user-taste update processes, the user-weight value shall be taken into account in the process between the vector of the favourite story and the ready user-taste vector. | Recommendation | Like
+R.2.1.18 | When the user's user-weight is 0, all values in the user-taste vector shall be reset to zero. | Recommendation | User-taste
+R.2.1.19 | The user-taste vector shall be updated after each like and unlike operation. | Recommendation | Update
+R.2.1.20 | There shall be a user-taste vector for each user and this vector must have the same id as the user id. | Recommendation | User-taste
+R.2.1.21 | The recommendation engine (Karadut) should be able to calculate the similarities between the vectors of the stories. | Recommendation | Similarity
+R.2.1.22 | Recommendation engine (Karadut) shall be able to calculate the similarities of user-taste vectors. | Recommendation | Similarity
+R.2.1.23 | Recommendation engine (Karadut) shall be able to calculate the similarities between user-taste vectors and story vectors. | Recommendation | Similarity
+R.2.1.24 | The Recommendation Engine (Karadut) shall suggest stories based on the similarities between user-taste and story vectors. | Recommendation | Similarity
+R.2.1.25 | Users shall be advised on the calculated similarity between their user-taste and the user-taste of other users. | Recommendation | -
+R.2.1.26 | Users shall be recommended stories based on the calculated similarities between their user-taste and the vector values of the stories. | Recommendation | -
+R.2.1.27 | The stories recommended to users shall not include stories that they have previously liked. | Recommendation | Excluded Suggestions
+R.2.1.28 | Among the accounts recommended to users for follow-up, the accounts they follow shall not be included. | Recommendation | Excluded Suggestions
+R.2.1.29 | When a story is deleted from the Dutluk, the vector value of that story shall also be deleted from the Recommendation Engine. | Recommendation | Delete Story
+R.2.2.30 | The recommendation engine (Karadut) shall also be designed to process incoming requests in order. | Recommendation | Robustness
+R.2.2.31 | The recommendation engine(Karadut) shall be designed to queue incoming requests when any endpoint is busy. | Recommendation | Robustness
+R.2.2.32 | While designing and developing the Recommendation Engine (Karadut), care shall be taken to ensure that it has a modular structure. | Recommendation | Maintainbility, Configurability
+R.2.2.33 | In Recommendation Engine (Karadut), similar tasks shall be collected under a function and code complexity will be avoided. | Recommendation | Flexibility , Usability
+R.2.2.34 | Functions written in the Recommendation Engine (Karadut) shall have a description section to increase redability. | Recommendation | Documentation
+R.2.2.35 | In order to localise possible errors in the Recommendation Engine (Karadut), log mechanisms shall be installed in the functions and modules in order to trace where the error came from. | Recommendation | Traceability
+R.2.2.36 | The db reset endpoint in the Recommendation Engine(Karadut) shall be password protected. | Recommendation | Securability
+
+
 
  
 
