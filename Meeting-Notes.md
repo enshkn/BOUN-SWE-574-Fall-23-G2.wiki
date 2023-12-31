@@ -2,6 +2,7 @@
 
 Date:  29/12/2023
 Participants: Deniz, Amine, Enes Hakan, Mücahit, Gökalp, Görkem, Tevfik
+
 Written By: Enes Hakan
 
 Agenda: The updated and integrated time picker component will be evaluated. The final status of the unit tests will be evaluated. Final arrangements to be made on the Frontend web app side will be discussed. Updates made on the Karadut side will be evaluated.
