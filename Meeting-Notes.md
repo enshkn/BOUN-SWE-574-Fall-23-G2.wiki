@@ -1,3 +1,21 @@
+# **Meeting Notes 15/12/2023**
+
+Date:  15/12/2023
+Participants: Deniz, Amine, Mücahit, Gökalp,Enes Hakan,Gorkem, Tevfik
+
+Agenda: The main topic of the meeting is the design of the new time picker component after the second milestone. This will cover more time resolutions. For this purpose, the existing backend structure was evaluated at the meeting and how to proceed was discussed. Evaluations were made about the improvements to be made on the webapp side.
+
+Discussions: 
+- The new component should be as compatible as possible with the existing backend structure and mobile application.
+- It was evaluated that the improvements to be made on the Frontend Webapp side are important and should be given importance in terms of parallel development of the project.
+
+Actions:
+- It was decided that Enes Hakan will design the new time picker component
+- Existing deficiencies on the frontend webapp side were removed and issues were identified.
+- It was decided to complete the new picker component and frontend webapp developments until the next meeting.
+
+Written By:Enes Hakan
+
 # **Meeting Notes 08/12/2023**
 Date:  08/12/2023
 Participants: Deniz, Amine, Mücahit, Gökalp,Enes Hakan, 
