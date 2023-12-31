@@ -134,9 +134,12 @@ Actions:
 # **Meeting Notes 17/11/2023**
 Date:  17/11/2023
 Participants: Deniz, Amine, Gökalp, Mücahit, Enes Hakan, Tevfik, Uğur, Görkem
+
 Written By: Enes Hakan
 
-Agenda: Web App UI Progress, Mobile App Progress, Backend-Recommendation System Progress Reviews and new responsibility allocations.
+Agenda: 
+
+Web App UI Progress, Mobile App Progress, Backend-Recommendation System Progress Reviews and new responsibility allocations.
 
 Discussion:
 
