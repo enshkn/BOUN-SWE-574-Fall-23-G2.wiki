@@ -78,6 +78,8 @@ Actions:
 * For the Recommendation Engine, a planning was made so that the functions required by the backend will be written first and then implemented.
 * Mobile team decided to continue routine developments.
 
+Written By: Enes Hakan
+
 # **Meeting Notes 17/11/2023**
 Date:  17/11/2023
 Participants: Deniz, Amine, Gökalp, Mücahit, Enes Hakan, Tevfik, Uğur, Görkem
