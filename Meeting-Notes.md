@@ -1,16 +1,16 @@
 # **Meeting Notes 22/12/2023**
 
-* Date:  22/12/2023
-* Participants: Deniz, Amine, Enes Hakan, Mücahit, Gökalp, Gorkem, Tevfik
+Date:  22/12/2023
+Participants: Deniz, Amine, Enes Hakan, Mücahit, Gökalp, Gorkem, Tevfik
 
-* Agenda: The new date-time picker designed in the meeting will be evaluated and its needs will be determined. Frontend webapp developments will be evaluated and new tasks will be determined. Evaluations will be made about the test status of the project. Asynchronous migration of Karadut will be evaluated.
+Agenda: The new date-time picker designed in the meeting will be evaluated and its needs will be determined. Frontend webapp developments will be evaluated and new tasks will be determined. Evaluations will be made about the test status of the project. Asynchronous migration of Karadut will be evaluated.
 
-* Discussions: 
+Discussions: 
 - The component designed by Enes Hakan was evaluated. It was seen that the component does not have some features required by the existing backend structure and evaluations were made about them.
 - The necessity of increasing the momentum in the developments made on the frontend webapp side was emphasised.
 - It was evaluated that the missing tests should be written for the existing functions and modules of the teams.
 
-* Actions:
+Actions:
 - Enes Hakan will add some UI improvements in the component he designed and the logic part needed for the backend.
 - Enes Hakan will make migrate Karadut to asynchronous architecture to handle multiple requests.
 - The open issues from the issues created last week will continue to be developed by the Frontend WebApp team. Enes will also be supported by Hakan and Gokalp.
