@@ -103,6 +103,8 @@ Actions:
 * Function and their triggering mechanism for the Recommendation System will be designed according to architecture and requirements will be written and made ready for implementation.
 * Mobile App side will continue to develop and improve.
 
+Written By: Enes Hakan
+
 # **Meeting Notes 13/11/2023**
 Date:  13/11/2023
 Participants: Deniz, Amine, Gökalp, Mücahit, Enes Hakan, Tevfik, Uğur
