@@ -11,6 +11,7 @@ Discussions:
 - The new date time picker designed by Enes Hakan and integrated with Deniz review was evaluated.
 - The need for Gökalp and Görkem to use the new date time picker in their work on the frontend side was evaluated.
 - The solution for the deficiency in Karadut's performance report (suggesting a story consisting of one word) was evaluated.
+
 Actions:
 - Teams will complete the unit tests.
 - Gökalp and Görkem will continue frontend development to complete the open issues. 
@@ -28,7 +29,7 @@ Agenda: The new date-time picker designed in the meeting will be evaluated and i
 
 Discussions: 
 - The component designed by Enes Hakan was evaluated. It was seen that the component does not have some features required by the existing backend structure and evaluations were made about them.
-- The necessity of increasing the momentum in the developments made on the frontend webapp side was emphasised.
+- The necessity of increasing the momentum in the developments made on the frontend web app side was emphasised.
 - It was evaluated that the missing tests should be written for the existing functions and modules of the teams.
 
 Actions:
@@ -41,13 +42,16 @@ Actions:
 
 Date:  15/12/2023
 Participants: Deniz, Amine, Mücahit, Gökalp,Enes Hakan,Gorkem, Tevfik
+
 Written By: Enes Hakan
 
 Agenda: The main topic of the meeting is the design of the new time picker component after the second milestone. This will cover more time resolutions. For this purpose, the existing backend structure was evaluated at the meeting and how to proceed was discussed. Evaluations were made about the improvements to be made on the web app side.
 
+
 Discussions: 
 - The new component should be as compatible as possible with the existing backend structure and mobile application.
 - It was evaluated that the improvements to be made on the Frontend Web app side are important and should be given importance in terms of parallel development of the project.
+
 
 Actions:
 - It was decided that Enes Hakan will design the new time picker component
@@ -101,6 +105,8 @@ Actions:
 # **Meeting Notes 20/11/2023**
 Date:  20/11/2023
 Participants: Deniz, Amine, Gökalp, Mücahit, Enes Hakan, Görkem
+
+
 Written By: Enes Hakan
 
 Agenda: 
