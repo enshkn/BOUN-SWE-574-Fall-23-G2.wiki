@@ -5,7 +5,9 @@ Participants: Deniz, Amine, Enes Hakan, Mücahit, Gökalp, Görkem, Tevfik
 
 Written By: Enes Hakan
 
-Agenda: The updated and integrated time picker component will be evaluated. The final status of the unit tests will be evaluated. Final arrangements to be made on the Frontend web app side will be discussed. Updates made on the Karadut side will be evaluated.
+Agenda: 
+
+The updated and integrated time picker component will be evaluated. The final status of the unit tests will be evaluated. Final arrangements to be made on the Frontend web app side will be discussed. Updates made on the Karadut side will be evaluated.
 
 Discussions: 
 - The new date time picker designed by Enes Hakan and integrated with Deniz review was evaluated.
@@ -25,7 +27,9 @@ Participants: Deniz, Amine, Enes Hakan, Mücahit, Gökalp, Gorkem, Tevfik
 
 Written By: Enes Hakan
 
-Agenda: The new date-time picker designed in the meeting will be evaluated and its needs will be determined. Frontend webapp developments will be evaluated and new tasks will be determined. Evaluations will be made about the test status of the project. Asynchronous migration of Karadut will be evaluated.
+Agenda: 
+
+The new date-time picker designed in the meeting will be evaluated and its needs will be determined. Frontend webapp developments will be evaluated and new tasks will be determined. Evaluations will be made about the test status of the project. Asynchronous migration of Karadut will be evaluated.
 
 Discussions: 
 - The component designed by Enes Hakan was evaluated. It was seen that the component does not have some features required by the existing backend structure and evaluations were made about them.
