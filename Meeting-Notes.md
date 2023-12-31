@@ -21,6 +21,7 @@ Actions:
 
 Date:  22/12/2023
 Participants: Deniz, Amine, Enes Hakan, Mücahit, Gökalp, Gorkem, Tevfik
+
 Written By: Enes Hakan
 
 Agenda: The new date-time picker designed in the meeting will be evaluated and its needs will be determined. Frontend webapp developments will be evaluated and new tasks will be determined. Evaluations will be made about the test status of the project. Asynchronous migration of Karadut will be evaluated.
