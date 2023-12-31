@@ -1,7 +1,26 @@
+# **Meeting Notes 29/12/2023**
+
+Date:  29/12/2023
+Participants: Deniz, Amine, Enes Hakan, Mücahit, Gökalp, Görkem, Tevfik
+Written By: Enes Hakan
+
+Agenda: The updated and integrated time picker component will be evaluated. The final status of the unit tests will be evaluated. Final arrangements to be made on the Frontend web app side will be discussed. Updates made on the Karadut side will be evaluated.
+
+Discussions: 
+- The new date time picker designed by Enes Hakan and integrated with Deniz review was evaluated.
+- The need for Gökalp and Görkem to use the new date time picker in their work on the frontend side was evaluated.
+- The solution for the deficiency in Karadut's performance report (suggesting a story consisting of one word) was evaluated.
+Actions:
+- Teams will complete the unit tests.
+- Gökalp and Görkem will continue frontend development to complete the open issues. 
+- Report creation will be started.
+- Team specific parts of the report will be distributed and created in parallel under team coordination.
+
 # **Meeting Notes 22/12/2023**
 
 Date:  22/12/2023
 Participants: Deniz, Amine, Enes Hakan, Mücahit, Gökalp, Gorkem, Tevfik
+Written By: Enes Hakan
 
 Agenda: The new date-time picker designed in the meeting will be evaluated and its needs will be determined. Frontend webapp developments will be evaluated and new tasks will be determined. Evaluations will be made about the test status of the project. Asynchronous migration of Karadut will be evaluated.
 
@@ -15,29 +34,29 @@ Actions:
 - Enes Hakan will make migrate Karadut to asynchronous architecture to handle multiple requests.
 - The open issues from the issues created last week will continue to be developed by the Frontend WebApp team. Enes will also be supported by Hakan and Gokalp.
 - Until the next meeting, the test cases and plans of the teams will be made.
-Written By: Enes Hakan
 
 # **Meeting Notes 15/12/2023**
 
 Date:  15/12/2023
 Participants: Deniz, Amine, Mücahit, Gökalp,Enes Hakan,Gorkem, Tevfik
+Written By: Enes Hakan
 
-Agenda: The main topic of the meeting is the design of the new time picker component after the second milestone. This will cover more time resolutions. For this purpose, the existing backend structure was evaluated at the meeting and how to proceed was discussed. Evaluations were made about the improvements to be made on the webapp side.
+Agenda: The main topic of the meeting is the design of the new time picker component after the second milestone. This will cover more time resolutions. For this purpose, the existing backend structure was evaluated at the meeting and how to proceed was discussed. Evaluations were made about the improvements to be made on the web app side.
 
 Discussions: 
 - The new component should be as compatible as possible with the existing backend structure and mobile application.
-- It was evaluated that the improvements to be made on the Frontend Webapp side are important and should be given importance in terms of parallel development of the project.
+- It was evaluated that the improvements to be made on the Frontend Web app side are important and should be given importance in terms of parallel development of the project.
 
 Actions:
 - It was decided that Enes Hakan will design the new time picker component
-- Existing deficiencies on the frontend webapp side were removed and issues were identified.
-- It was decided to complete the new picker component and frontend webapp developments until the next meeting.
+- Existing deficiencies on the frontend web app side were removed and issues were identified.
+- It was decided to complete the new picker component and frontend web app developments until the next meeting.
 
 Written By:Enes Hakan
 
 # **Meeting Notes 08/12/2023**
 Date:  08/12/2023
-Participants: Deniz, Amine, Mücahit, Gökalp,Enes Hakan, 
+Participants: Deniz, Amine, Mücahit, Gökalp, Enes Hakan, 
 
 Agenda:
 * Feedback of customer presentation 2
@@ -80,6 +99,7 @@ Actions:
 # **Meeting Notes 20/11/2023**
 Date:  20/11/2023
 Participants: Deniz, Amine, Gökalp, Mücahit, Enes Hakan, Görkem
+Written By: Enes Hakan
 
 Agenda: 
 * The issues that have been open for a long time have been criticised by Suzan Hoca that they should be closed, reassigned or cancelled (accepting the consequences). It was especially recommended that we take a quick action on this issue and it was also emphasised that the issue will be followed up by Suzan Hoca.
@@ -97,11 +117,10 @@ Actions:
 * For the Recommendation Engine, a planning was made so that the functions required by the backend will be written first and then implemented.
 * Mobile team decided to continue routine developments.
 
-Written By: Enes Hakan
-
 # **Meeting Notes 17/11/2023**
 Date:  17/11/2023
 Participants: Deniz, Amine, Gökalp, Mücahit, Enes Hakan, Tevfik, Uğur, Görkem
+Written By: Enes Hakan
 
 Agenda: Web App UI Progress, Mobile App Progress, Backend-Recommendation System Progress Reviews and new responsibility allocations.
 
@@ -121,8 +140,6 @@ Actions:
 * For the developments on the Web App UI side, the frontend team will open a special branch for themselves when necessary to prevent conflicts when working in parallel.
 * Function and their triggering mechanism for the Recommendation System will be designed according to architecture and requirements will be written and made ready for implementation.
 * Mobile App side will continue to develop and improve.
-
-Written By: Enes Hakan
 
 # **Meeting Notes 13/11/2023**
 Date:  13/11/2023
