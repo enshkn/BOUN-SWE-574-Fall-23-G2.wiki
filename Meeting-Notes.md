@@ -49,7 +49,9 @@ Participants: Deniz, Amine, Mücahit, Gökalp,Enes Hakan,Gorkem, Tevfik
 
 Written By: Enes Hakan
 
-Agenda: The main topic of the meeting is the design of the new time picker component after the second milestone. This will cover more time resolutions. For this purpose, the existing backend structure was evaluated at the meeting and how to proceed was discussed. Evaluations were made about the improvements to be made on the web app side.
+Agenda: 
+
+The main topic of the meeting is the design of the new time picker component after the second milestone. This will cover more time resolutions. For this purpose, the existing backend structure was evaluated at the meeting and how to proceed was discussed. Evaluations were made about the improvements to be made on the web app side.
 
 
 Discussions: 
