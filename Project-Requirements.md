@@ -136,8 +136,15 @@ R.2.2.33 | In Recommendation Engine (Karadut), similar tasks shall be collected 
 R.2.2.34 | Functions written in the Recommendation Engine (Karadut) shall have a description section to increase redability. | Recommendation | Documentation
 R.2.2.35 | In order to localise possible errors in the Recommendation Engine (Karadut), log mechanisms shall be installed in the functions and modules in order to trace where the error came from. | Recommendation | Traceability
 R.2.2.36 | The db reset endpoint in the Recommendation Engine(Karadut) shall be password protected. | Recommendation | Securability
-
-
+R.2.2.37 | Unit test shall be done for login page. | Unit Test | Test
+R.2.2.38 | Unit test shall be done for register page. | Unit Test | Test
+R.2.2.39 | Unit test shall be done for all stories page. | Unit Test | Test
+R.2.2.40 | Unit test shall be done for profile page. | Unit Test | Test
+R.2.2.41 | Unit test shall be done for followed user stories page. | Unit Test | Test
+R.2.2.42 | Unit test shall be done for recommended page. | Unit Test | Test
+R.2.2.43 | Unit test shall be done for story detail page. | Unit Test | Test
+R.2.2.44 | Unit test shall be done for story search page. | Unit Test | Test
+R.2.2.45 | Unit test shall be done for time line search page. | Unit Test | Test
 
  
 
