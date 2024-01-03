@@ -12,4 +12,4 @@ https://phdstatsphys.wordpress.com/2018/12/27/word2vec-how-to-train-and-update-i
 https://medium.com/bili%C5%9Fim-hareketi/word-embedding-teknikleri-word2vec-nedir-tf-idf-nedir-e2f826dd9178
 https://www.kaggle.com/code/christofhenkel/how-to-preprocessing-when-using-embedding
 # Karadut Performance Reports
-https://drive.google.com/drive/folders/1uX3A2o9DqpywtMYAQoVtQTx8yYhnKqm
+https://drive.google.com/drive/folders/1uX3A2o9DqpywtMYAQoVtQTx8yYhnKqmp
